@@ -1,17 +1,7 @@
 # Cloudflare Pages configuration
 name = "openclaw-mission-control"
+pages_build_output_dir = "dist"
 compatibility_date = "2024-01-01"
 
-# Build command and output directory
-[build]
-command = "npm run build"
-output_directory = "dist"
-
-# Environment variables (optional - can also use Cloudflare dashboard)
 [env.production]
 name = "openclaw-mission-control"
-
-# Custom domain (optional - configure after first deploy)
-# [[env.production.routes]]
-# pattern = "mission-control.yourdomain.com"
-# custom_domain = true
